@@ -106,3 +106,10 @@ Redis-based holds, automatic background cleanup, complete payment webhook proces
 ## Conclusion
 
 The project demonstrates a normalized MySQL schema for movie ticket booking, successful showtime retrieval, and foundational protection against duplicate active seat holds.
+
+
+## Submission Information
+
+This project contains the MySQL database design,
+sample data, show listing queries, and seat locking tests
+for the BookMyShow ticket booking scenario.
